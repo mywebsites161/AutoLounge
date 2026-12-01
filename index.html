@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101111">
+  <meta name="description" content="AutoLounge — продажа и выкуп автомобилей, Trade-In и доставка по России. Автомобили в наличии в Ростове-на-Дону.">
+  <title>AutoLounge — автомобили с выгодой</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Автомобили в наличии · Доставка по всей России</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="AutoLounge — главная"><img src="assets/autolounge-logo.jpg" alt="Логотип AutoLounge"><span>Auto<span>Lounge</span></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+    <nav class="main-nav" aria-label="Главная навигация">
+        <a class="current" href="index.html#cars">Автомобили</a><a href="trade-in.html">Trade-In</a><a href="offers.html">Спецпредложения</a><a href="credit.html">Кредит</a><a href="buyout.html">Выкуп авто</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <a class="header-phone" href="tel:+79287642044"><span>Позвонить</span><b>8 928 764-20-44</b></a>
+  </header>
+
+  <main>
+    <section class="hero hero-no-photo" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AUTOLOUNGE · РОСТОВ-НА-ДОНУ</p>
+        <h1>Ваш следующий<br>автомобиль <em>уже здесь.</em></h1>
+        <p class="hero-lead">Продажа, выкуп и обмен автомобилей.<br>Подберём выгодный вариант и доставим по России.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#cars">Смотреть автомобили <span>↗</span></a><a class="text-link" href="trade-in.html">Оценить свой автомобиль <span>→</span></a></div>
+        <div class="hero-notes"><span>01 <i>Автомобили в наличии</i></span><span>02 <i>Быстрые сделки</i></span><span>03 <i>Доставка по РФ</i></span></div>
+      </div>
+      <div class="hero-brand-panel"><span class="brand-panel-label">НАЙДИТЕ СВОЮ МАРКУ</span><div class="brand-tiles">
+        <a href="#cars" data-brand="Lexus"><span class="make-mark lexus-mark">L</span><b>Lexus</b></a><a href="#cars" data-brand="Toyota"><span class="make-mark toyota-mark">T</span><b>Toyota</b></a><a href="#cars" data-brand="BMW"><span class="make-mark bmw-mark">BMW</span><b>BMW</b></a><a href="#cars" data-brand="Kia"><span class="make-mark kia-mark">KИA</span><b>Kia</b></a><a href="#cars" data-brand="Land Rover"><span class="make-mark landrover-mark">LR</span><b>Land Rover</b></a>
+      </div><p>Выберите марку — покажем автомобили в наличии</p></div>
+      <div class="hero-index">AUTOLOUNGE <span>·</span> 2026</div>
+    </section>
+
+    <section class="inventory section-wrap" id="cars">
+      <div class="section-heading"><div><p class="eyebrow">ПОДБРАНО ДЛЯ ВАС</p><h2>Автомобили <em>в наличии</em></h2></div><a class="text-link" href="contacts.html">Нужен другой автомобиль? <span>→</span></a></div>
+      <div class="filter-row"><span class="catalog-summary">7 автомобилей · Цены и характеристики в карточках</span><span class="sort-label">Данные актуальны на момент обновления каталога</span></div>
+      <div class="car-grid">
+        <article class="car-card" data-type="suv" data-make="Lexus" data-model="RX" data-year="2017" data-price="3600000" data-transmission="Автомат" data-fuel="Бензин" data-mileage="85000"><a class="car-photo" href="contacts.html"><img src="assets/cars/lexus-rx-2017.jpg" alt="Lexus RX 2017"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Lexus RX</h3><span>2017</span></div><p class="car-spec">3.5 · бензин · автомат · полный привод</p><div class="car-bottom"><b>3 600 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="suv" data-make="Land Rover" data-model="Range Rover Sport" data-year="2016" data-price="2800000" data-transmission="Автомат" data-fuel="Дизель" data-mileage="999999"><a class="car-photo" href="contacts.html"><img src="assets/cars/range-rover-sport-2016.jpg" alt="Range Rover Sport 2016"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Range Rover Sport</h3><span>2016</span></div><p class="car-spec">3.0 · дизель · автомат</p><div class="car-bottom"><b>2 800 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="sedan" data-make="Toyota" data-model="Camry" data-year="2021" data-price="2700000" data-transmission="Автомат" data-fuel="Бензин" data-mileage="104000"><a class="car-photo" href="contacts.html"><img src="assets/cars/toyota-camry-2021.jpg" alt="Toyota Camry 2021"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Toyota Camry</h3><span>2021</span></div><p class="car-spec">2.5 · автомат · пробег 104 000 км</p><div class="car-bottom"><b>2 700 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="minivan" data-make="Kia" data-model="Carnival" data-year="2021" data-price="3400000" data-transmission="Автомат" data-fuel="Дизель" data-mileage="179000"><a class="car-photo" href="contacts.html"><img src="assets/cars/kia-carnival-2021.jpg" alt="Kia Carnival 2021"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Kia Carnival</h3><span>2021</span></div><p class="car-spec">дизель · автомат · пробег 179 000 км</p><div class="car-bottom"><b>3 400 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="suv" data-make="Land Rover" data-model="Range Rover Sport" data-year="2013" data-price="2250000" data-transmission="Автомат" data-fuel="Дизель" data-mileage="332000"><a class="car-photo" href="contacts.html"><img src="assets/cars/range-rover-sport-2013.jpg" alt="Range Rover Sport 2013"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Range Rover Sport</h3><span>2013</span></div><p class="car-spec">3.0 · дизель · автомат · пробег 332 000 км</p><div class="car-bottom"><b>2 250 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="suv" data-make="BMW" data-model="X7" data-year="2021" data-price="9500000" data-transmission="Автомат" data-fuel="Бензин" data-mileage="59000"><a class="car-photo" href="contacts.html"><img src="assets/cars/bmw-x7-2021.jpg" alt="BMW X7 2021"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>BMW X7</h3><span>2021</span></div><p class="car-spec">3.0 · бензин · автомат · 59 000 км</p><div class="car-bottom"><b>9 500 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+        <article class="car-card" data-type="suv" data-make="Lexus" data-model="RX 300" data-year="2025" data-price="7400000" data-transmission="Автомат" data-fuel="Бензин" data-mileage="295"><a class="car-photo" href="contacts.html"><img src="assets/cars/lexus-rx-2025.jpg" alt="Lexus RX 300 2025"><span class="car-badge">В наличии</span><span class="photo-arrow">↗</span></a><div class="car-info"><div class="car-title"><h3>Lexus RX 300</h3><span>2025</span></div><p class="car-spec">бензин · автомат · пробег 295 км</p><div class="car-bottom"><b>7 400 000 ₽</b><a href="contacts.html">Подробнее <span>→</span></a></div></div></article>
+      </div>
+      <form class="catalog-filter" id="catalog-filter">
+        <div class="filter-heading"><div><p class="eyebrow">ПОДБОР АВТОМОБИЛЯ</p><h3>Фильтры <em>по параметрам</em></h3></div><button class="clear-filters" type="reset">Сбросить фильтры ↺</button></div>
+        <div class="filter-fields">
+          <label>Цена от, ₽<input type="number" name="minPrice" min="0" placeholder="Любая"></label><label>Цена до, ₽<input type="number" name="maxPrice" min="0" placeholder="Любая"></label>
+          <label>Марка<select name="make"><option value="">Любая марка</option><option>Lexus</option><option>Toyota</option><option>BMW</option><option>Kia</option><option>Land Rover</option></select></label>
+          <label>Модель<select name="model"><option value="">Любая модель</option><option>RX</option><option>RX 300</option><option>Camry</option><option>X7</option><option>Carnival</option><option>Range Rover Sport</option></select></label>
+          <label>Год от<input type="number" name="minYear" min="1990" max="2026" placeholder="От"></label><label>Год до<input type="number" name="maxYear" min="1990" max="2026" placeholder="До"></label>
+          <label>Коробка передач<select name="transmission"><option value="">Любая</option><option>Автомат</option></select></label><label>Топливо<select name="fuel"><option value="">Любое</option><option>Бензин</option><option>Дизель</option></select></label>
+          <label>Пробег до, км<input type="number" name="maxMileage" min="0" placeholder="Любой"></label>
+        </div><div class="filter-actions"><span class="filter-count" aria-live="polite">Показано 7 автомобилей</span><button class="button button-gold" type="submit">Показать автомобили <span>↗</span></button></div>
+      </form>
+      <div class="inventory-foot"><span>Не нашли подходящий вариант?</span><a class="button button-outline" href="contacts.html">Оставить заявку <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img src="assets/autolounge-logo.jpg" alt=""><span>Auto<span>Lounge</span></span></a><p>Автомобили с выгодой.<br>Ростов-на-Дону · Доставка по России.</p><div class="footer-nav"><a href="index.html#cars">Автомобили</a><a href="trade-in.html">Trade-In</a><a href="offers.html">Спецпредложения</a><a href="credit.html">Кредит</a><a href="buyout.html">Выкуп авто</a><a href="contacts.html">Контакты</a></div><div class="footer-social"><a href="https://t.me/djodjo9191" target="_blank" rel="noreferrer">TG Давид ↗</a><a href="https://t.me/g_yayloyan" target="_blank" rel="noreferrer">TG Григорий ↗</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> AutoLounge</span><button class="inline-link privacy-open">Политика конфиденциальности</button><span>Ростов-на-Дону</span></div></footer>
+
+  <dialog class="privacy-dialog"><button class="dialog-close" aria-label="Закрыть">×</button><p class="eyebrow">AUTOLOUNGE</p><h2>Политика конфиденциальности</h2><p>Эта версия является основой для согласования. Перед публикацией владелец сайта должен указать полное наименование оператора персональных данных, юридический адрес, рабочие контакты и окончательные цели и сроки обработки.</p><h3>Какие данные собираются</h3><p>При отправке формы пользователь указывает имя и номер телефона. Эти сведения используются для обратной связи по оставленному обращению.</p><h3>Согласие пользователя</h3><p>Отправляя форму и отмечая поле согласия, пользователь подтверждает согласие на обработку указанных данных для связи по запросу. До запуска сайта текст необходимо проверить и дополнить реквизитами оператора и порядком отзыва согласия.</p><h3>Связаться с AutoLounge</h3><p>Ростов-на-Дону, хутор Ленинаван, ул. Садовая, 31/1<br><a href="tel:+79287642044">8 928 764-20-44</a></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
